@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STANDARD SAMPLE | Логистика және Тахограф</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, footer { background-color: #1e3a8a; color: white; padding: 20px; text-align: center; }
+    nav { background-color: #3b82f6; display: flex; justify-content: center; gap: 30px; padding: 10px 0; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    section { padding: 30px; }
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    .lang-switcher { margin-top: 10px; text-align: center; }
+    .lang-switcher button { margin: 0 5px; }
+    .address-link { display: block; margin-top: 8px; color: #1e3a8a; font-weight: bold; }
+    .logo-truck { width: 40px; vertical-align: middle; margin-right: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><img src="https://cdn-icons-png.flaticon.com/512/744/744465.png" alt="truck icon" class="logo-truck">STANDARD SAMPLE</h1>
+    <p data-kk="Тахограф және логистика саласындағы қызметтер" data-ru="Услуги в сфере тахографов и логистики">Тахограф және логистика саласындағы қызметтер</p>
+    <div class="lang-switcher">
+      <button onclick="setLang('kk')">Қазақша</button>
+      <button onclick="setLang('ru')">Русский</button>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#home" data-kk="Басты бет" data-ru="Главная">Басты бет</a>
+    <a href="#services" data-kk="Қызметтер" data-ru="Услуги">Қызметтер</a>
+    <a href="#logistics" data-kk="Логистика" data-ru="Логистика">Логистика</a>
+    <a href="#contact" data-kk="Байланыс" data-ru="Контакты">Байланыс</a>
+  </nav>
+
+  <section id="home">
+    <h2 data-kk="Біз туралы" data-ru="О нас">Біз туралы</h2>
+    <p data-kk="STANDARD SAMPLE – тахограф және логистика саласында сенімді серіктесіңіз." 
+       data-ru="STANDARD SAMPLE – ваш надежный партнер в сфере тахографов и логистики.">
+       STANDARD SAMPLE – тахограф және логистика саласында сенімді серіктесіңіз.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2 data-kk="Біздің қызметтер" data-ru="Наши услуги">Біздің қызметтер</h2>
+    <ul>
+      <li data-kk="Тахограф сертификаттары" data-ru="Сертификаты тахографов">Тахограф сертификаттары</li>
+      <li data-kk="Жүргізуші картасы" data-ru="Карта водителя">Жүргізуші картасы</li>
+      <li data-kk="Калибровка" data-ru="Калибровка">Калибровка</li>
+      <li data-kk="Тахографтарды ауыстыру" data-ru="Замена тахографов">Тахографтарды ауыстыру</li>
+    </ul>
+  </section>
+
+  <section id="logistics">
+    <h2 data-kk="Логистика қызметтері" data-ru="Логистические услуги">Логистика қызметтері</h2>
+    <ul>
+      <li data-kk="ADR сертификаты" data-ru="Сертификат ADR">ADR сертификаты</li>
+      <li data-kk="СМР құжаттары" data-ru="Документы CMR">СМР құжаттары</li>
+      <li data-kk="Кедендік куәлік" data-ru="Таможенное свидетельство">Кедендік куәлік</li>
+      <li data-kk="Рұқсат картасы" data-ru="Карта допуска">Рұқсат картасы</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2 data-kk="Байланыс" data-ru="Контакты">Байланыс</h2>
+    <p data-kk="Бізбен хабарласу үшін төмендегі WhatsApp түймесін басыңыз немесе мекенжайымызға келіңіз."
+       data-ru="Свяжитесь с нами по WhatsApp или приходите по адресу:">
+      Бізбен хабарласу үшін төмендегі WhatsApp түймесін басыңыз немесе мекенжайымызға келіңіз.
+    </p>
+    <p>
+      <strong style="color:#1e3a8a">1-офис:</strong>
+      <a class="address-link" href="https://go.2gis.com/bQKSq" target="_blank">https://go.2gis.com/bQKSq</a>
+    </p>
+    <p>
+      <strong style="color:#1e3a8a">2-офис:</strong>
+      <a class="address-link" href="https://go.2gis.com/hJTlU" target="_blank">https://go.2gis.com/hJTlU</a>
+    </p>
+    <a class="btn-whatsapp" href="https://wa.me/77713553946" target="_blank">WhatsApp арқылы жазу</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 STANDARD SAMPLE</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll('[data-kk]').forEach(el => {
+        el.textContent = el.getAttribute(`data-${lang}`);
+      });
+    }
+  </script>
+</body>
+</html>
+репе
